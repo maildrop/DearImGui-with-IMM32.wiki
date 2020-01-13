@@ -9,6 +9,7 @@ In the days of MS-DOS, it was called a front-end processor (FEP). Today, it is c
 ![JapaneseTypeWriter](https://upload.wikimedia.org/wikipedia/commons/6/6d/Japanese_typewriter_SH-280.jpg)
 This image is an old Japanese typewriter.
 an user has picked up character from the board.
+[Japanese typewriter SH-280.jpg](https://commons.wikimedia.org/wiki/File:Japanese_typewriter_SH-280.jpg)
 
 Today, users do not use keyboards with such a large number of keys, but from the application's point of view, they appear to be using such a keyboard. In windows, that is the character you receive using WM_CHAR.
 
