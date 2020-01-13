@@ -14,3 +14,5 @@ an user has picked up character from the board.
 Today, users do not use keyboards with such a large number of keys, but from the application's point of view, they appear to be using such a keyboard. In windows, that is the character you receive using WM_CHAR.
 
 This mechanism worked very well, keeping application changes to a minimum.
+
+Therefore, IME support is essential for today's Far East Asian character input.
