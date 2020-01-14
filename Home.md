@@ -30,3 +30,18 @@ Note
 Alt + `and Alt + @ are assigned to the IME ON / OFF key for historical reasons. Be careful when choosing shortcut keys for your application.
 Recent IMEs also capture Alt + Backspace and IME is enabled. Please note that Alt + Backspace works differently on Google IME.
 ```
+# Major IME
+
+IME has several implementations.
+
+Unfortunately, the behavior is slightly different depending on the implementation.
+Here are the major implementations.
+
+- Microsoft IME
+-- IME standard in Microsoft Windows
+
+- [Google Japanese Input](https://www.google.co.jp/ime/)
+
+- [ATOK](https://atok.com/index.html)
+-- Software with a long history. it has been used for over 30 years
+
