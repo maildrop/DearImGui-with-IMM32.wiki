@@ -13,6 +13,18 @@ Today, users do not use keyboards with such a large number of keys, but from the
 This mechanism worked very well, keeping application changes to a minimum.
 
 Therefore, IME support is essential for today's Far East Asian character input.
+I explained that the role of the IME is to implement such a virtual keyboard with many keys.
+Now, how to use such a virtual keyboard.
+
+Currently used physical keyboards are mainly keyboards for inputting English text and keyboards with some additional keys.
+In the Japanese environment, a keyboard with 106 keys, the specifications of which were determined by OADG, and a 109 keyboard with three additional Win and App keys are used.
+Depending on user preferences, 101/104 keyboards are also used. In other words, it's almost the same as your keyboard.
+
+```
+Note
+Alt + `and Alt + @ are assigned to the IME ON / OFF key for historical reasons. Be careful when choosing shortcut keys for your application.
+Recent IMEs also capture Alt + Backspace and IME is enabled. Please note that Alt + Backspace works differently on Google IME.
+```
 
 # IME terminology
 
