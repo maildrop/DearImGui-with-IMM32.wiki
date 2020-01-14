@@ -8,7 +8,10 @@ This image is an old Japanese typewriter.
 an user has picked up character from the board.
 [Japanese typewriter SH-280.jpg](https://commons.wikimedia.org/wiki/File:Japanese_typewriter_SH-280.jpg)
 
-Today, users do not use keyboards with such a large number of keys, but from the application's point of view, they appear to be using such a keyboard. In windows, that is the character you receive using WM_CHAR.
+Today, users do not use keyboards with such a large number of keys, Currently used physical keyboards are mainly keyboards for inputting English text and keyboards with some additional keys.
+In the Japanese environment, a keyboard with 106 keys, the specifications of which were determined by OADG, and a 109 keyboard with three additional Win and App keys are used.
+Depending on user preferences, 101/104 keyboards are also used. In other words, it's almost the same as your keyboard.
+but from the application's point of view, they appear to be using such a keyboard. In windows, that is the character you receive using WM_CHAR.
 
 This mechanism worked very well, keeping application changes to a minimum.
 
@@ -17,9 +20,7 @@ Therefore, IME support is essential for today's Far East Asian character input.
 I explained that the role of the IME is to implement such a virtual keyboard with many keys.
 Now, how to use such a virtual keyboard.
 
-Currently used physical keyboards are mainly keyboards for inputting English text and keyboards with some additional keys.
-In the Japanese environment, a keyboard with 106 keys, the specifications of which were determined by OADG, and a 109 keyboard with three additional Win and App keys are used.
-Depending on user preferences, 101/104 keyboards are also used. In other words, it's almost the same as your keyboard.
+
 
 ```
 Note
