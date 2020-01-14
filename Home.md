@@ -14,7 +14,10 @@ Depending on user preferences, 101/104 keyboards are also used. In other words, 
 but from the application's point of view, they appear to be using keyboard with a large number of keys. In windows, that is the character you receive using WM_CHAR.
 
 This mechanism worked very well, keeping application changes to a minimum.
+```DearImGui-with-IMM32 implements this minimal change.```
 
+
+Far East Asian languages ​​will not be able to enter their own words without this IME support.
 Therefore, IME support is essential for today's Far East Asian character input.
 
 # IME terminology
