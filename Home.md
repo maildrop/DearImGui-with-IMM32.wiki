@@ -49,3 +49,6 @@ Here are the major implementations.
 - [ATOK](https://atok.com/index.html)
 -- Software with a long history. it has been used for over 30 years
 
+# implementation refenrece
+## IO.WantTextInput 
+![WantTextInput](https://raw.githubusercontent.com/maildrop/DearImGui-with-IMM32/master/doc/WantTextInput.png)
